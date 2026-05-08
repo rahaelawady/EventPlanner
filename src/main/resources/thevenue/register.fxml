@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER"
+      spacing="20"
+      style="-fx-background-color: linear-gradient(to bottom, #f8d7e3, #fceef5);"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="thevenue.controller.RegisterController">
+
+    <padding>
+        <Insets top="35" right="35" bottom="35" left="35"/>
+    </padding>
+
+    <Label text="❀ ✿ ❀"
+           style="-fx-font-size: 26px;
+                  -fx-text-fill: white;"/>
+
+    <Label text="Create Your Account ✨"
+           style="-fx-font-size: 28px;
+                  -fx-font-weight: bold;
+                  -fx-text-fill: #b85c8b;"/>
+
+    <TextField fx:id="nameField"
+               promptText="Name"
+               maxWidth="350"
+               style="-fx-background-color: white;
+                      -fx-background-radius: 25;
+                      -fx-padding: 12;
+                      -fx-border-color: #f3c4d7;
+                      -fx-border-radius: 25;"/>
+
+    <TextField fx:id="emailField"
+               promptText="Email"
+               maxWidth="350"
+               style="-fx-background-color: white;
+                      -fx-background-radius: 25;
+                      -fx-padding: 12;
+                      -fx-border-color: #f3c4d7;
+                      -fx-border-radius: 25;"/>
+
+    <PasswordField fx:id="passwordField"
+                   promptText="Password"
+                   maxWidth="350"
+                   style="-fx-background-color: white;
+                          -fx-background-radius: 25;
+                          -fx-padding: 12;
+                          -fx-border-color: #f3c4d7;
+                          -fx-border-radius: 25;"/>
+
+    <Button text="Register"
+            onAction="#handleRegister"
+            style="-fx-background-color: #d97ea8;
+                   -fx-text-fill: white;
+                   -fx-font-size: 14px;
+                   -fx-font-weight: bold;
+                   -fx-background-radius: 25;
+                   -fx-padding: 10 40 10 40;"/>
+
+    <Button text="Back To Home"
+            onAction="#goHome"
+            style="-fx-background-color: white;
+                   -fx-text-fill: #b85c8b;
+                   -fx-font-size: 14px;
+                   -fx-font-weight: bold;
+                   -fx-background-radius: 25;
+                   -fx-padding: 10 40 10 40;
+                   -fx-border-color: #f3c4d7;
+                   -fx-border-radius: 25;"/>
+
+    <Label text="Elegant Events • Beautiful Moments ✨"
+           style="-fx-font-size: 11px;
+                  -fx-text-fill: #c97aa0;"/>
+
+</VBox>
